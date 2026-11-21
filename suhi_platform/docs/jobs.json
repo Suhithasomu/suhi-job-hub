@@ -229,18 +229,6 @@
       "id": "8047150"
     },
     {
-      "title": "Analytics Engineer",
-      "company": "Reddit",
-      "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8282760",
-      "score": 69,
-      "source": "Greenhouse",
-      "posted": "2026-11-18",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8282760"
-    },
-    {
       "title": "Data Scientist, Enterprise Analytics",
       "company": "GitLab",
       "location": "Remote, Canada; Remote, United States",
@@ -263,6 +251,18 @@
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8883003002"
+    },
+    {
+      "title": "Analytics Engineer",
+      "company": "Reddit",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8282760",
+      "score": 69,
+      "source": "Greenhouse",
+      "posted": "2026-11-21",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8282760"
     },
     {
       "title": "Staff Data Scientist, Marketplace Analytics ",
@@ -343,7 +343,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8104403",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-11-18",
+      "posted": "2026-11-21",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8104403"
@@ -355,7 +355,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8126946",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-11-18",
+      "posted": "2026-11-21",
       "industry": "E-Commerce",
       "salary": "See posting",
       "id": "8126946"
@@ -379,7 +379,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/7974605",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-11-18",
+      "posted": "2026-11-21",
       "industry": "E-Commerce",
       "salary": "See posting",
       "id": "7974605"
@@ -411,14 +411,14 @@
     {
       "title": "Data Analyst, Intern",
       "company": "Stripe",
-      "location": "New York, Seattle, South San Francisco HQ",
-      "url": "https://stripe.com/jobs/search?gh_jid=8194291",
+      "location": "Toronto",
+      "url": "https://stripe.com/jobs/search?gh_jid=8194287",
       "score": 65,
       "source": "Greenhouse",
       "posted": "2026-11-19",
       "industry": "SaaS/Tech",
       "salary": "See posting",
-      "id": "8194291"
+      "id": "8194287"
     },
     {
       "title": "Finance and Strategy Data Analyst",
@@ -553,6 +553,18 @@
       "id": "5616144"
     },
     {
+      "title": "Data Engineer",
+      "company": "Brex",
+      "location": "S\u00e3o Paulo, S\u00e3o Paulo, Brazil",
+      "url": "https://www.brex.com/careers/8523806002?gh_jid=8523806002",
+      "score": 63,
+      "source": "Greenhouse",
+      "posted": "2026-10-13",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8523806002"
+    },
+    {
       "title": "Director, Data Engineering",
       "company": "Chime",
       "location": "San Francisco, CA, USA",
@@ -587,18 +599,6 @@
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8612045002"
-    },
-    {
-      "title": "Data Engineer",
-      "company": "Brex",
-      "location": "San Francisco, California, United States",
-      "url": "https://www.brex.com/careers/8366850002?gh_jid=8366850002",
-      "score": 63,
-      "source": "Greenhouse",
-      "posted": "2026-10-13",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8366850002"
     },
     {
       "title": "Staff Software Engineer, Risk Data Engineering",
@@ -760,13 +760,13 @@
       "title": "Data Engineer",
       "company": "Lyft",
       "location": "Toronto, Canada",
-      "url": "https://app.careerpuck.com/job-board/lyft/job/8931413002?gh_jid=8931413002",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8662205002?gh_jid=8662205002",
       "score": 63,
       "source": "Greenhouse",
       "posted": "2026-11-10",
       "industry": "SaaS/Tech",
       "salary": "See posting",
-      "id": "8931413002"
+      "id": "8662205002"
     },
     {
       "title": "Data Engineer Intern (Summer 2027)",
@@ -915,14 +915,14 @@
     {
       "title": "Data Analyst",
       "company": "Stripe",
-      "location": "Singapore",
-      "url": "https://stripe.com/jobs/search?gh_jid=8230296",
+      "location": "Canada",
+      "url": "https://stripe.com/jobs/search?gh_jid=5416444",
       "score": 60,
       "source": "Greenhouse",
       "posted": "2026-11-19",
       "industry": "SaaS/Tech",
       "salary": "See posting",
-      "id": "8230296"
+      "id": "5416444"
     },
     {
       "title": "Data Analyst, SF",
@@ -973,28 +973,16 @@
       "id": "8048080003"
     },
     {
-      "title": "Staff Data Scientist - Ads Measurement, Signals, Privacy",
-      "company": "Reddit",
-      "location": "Remote - British Columbia, Canada",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8103609",
+      "title": "Business Intelligence Manager II",
+      "company": "Instacart",
+      "location": "Canada - Remote (ON, AB, BC, or NS Only)",
+      "url": "https://instacart.careers/job/?gh_jid=8407369",
       "score": 60,
       "source": "Greenhouse",
-      "posted": "2026-11-18",
+      "posted": "2026-11-20",
       "industry": "SaaS/Tech",
       "salary": "See posting",
-      "id": "8103609"
-    },
-    {
-      "title": "Staff Data Scientist, Marketing",
-      "company": "Reddit",
-      "location": "Remote - Ontario, Canada",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/7931000",
-      "score": 60,
-      "source": "Greenhouse",
-      "posted": "2026-11-18",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "7931000"
+      "id": "8407369"
     },
     {
       "title": "Staff Data Analyst",
@@ -1007,6 +995,30 @@
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8827370002"
+    },
+    {
+      "title": "Staff Data Scientist - Ads Measurement, Signals, Privacy",
+      "company": "Reddit",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8072076",
+      "score": 60,
+      "source": "Greenhouse",
+      "posted": "2026-11-21",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8072076"
+    },
+    {
+      "title": "Staff Data Scientist, Marketing",
+      "company": "Reddit",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/7445240",
+      "score": 60,
+      "source": "Greenhouse",
+      "posted": "2026-11-21",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "7445240"
     },
     {
       "title": "Tech Lead Manager, Claude Code Data Scientist",
@@ -1033,11 +1045,11 @@
       "id": "5116820008"
     }
   ],
-  "total": 86,
-  "last_updated": "November 20, 2026 09:40 PM UTC",
+  "total": 87,
+  "last_updated": "November 21, 2026 08:22 PM UTC",
   "companies_scanned": 260,
   "sources": {
-    "greenhouse": 92,
+    "greenhouse": 94,
     "lever": 2,
     "ashby": 0,
     "workday": 0
