@@ -79,7 +79,7 @@
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8328780",
       "score": 73,
       "source": "Greenhouse",
-      "posted": "2026-11-23",
+      "posted": "2026-11-25",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8328780"
@@ -223,7 +223,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8282760",
       "score": 69,
       "source": "Greenhouse",
-      "posted": "2026-11-24",
+      "posted": "2026-11-25",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8282760"
@@ -331,7 +331,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8104403",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-11-24",
+      "posted": "2026-11-25",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8104403"
@@ -343,7 +343,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8126946",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-11-24",
+      "posted": "2026-11-25",
       "industry": "E-Commerce",
       "salary": "See posting",
       "id": "8126946"
@@ -367,7 +367,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/7974605",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-11-24",
+      "posted": "2026-11-25",
       "industry": "E-Commerce",
       "salary": "See posting",
       "id": "7974605"
@@ -463,7 +463,7 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8415333",
       "score": 64,
       "source": "Greenhouse",
-      "posted": "2026-11-24",
+      "posted": "2026-11-25",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8415333"
@@ -541,6 +541,18 @@
       "id": "8612045002"
     },
     {
+      "title": "Data Engineer",
+      "company": "Brex",
+      "location": "San Francisco, California, United States",
+      "url": "https://www.brex.com/careers/8366850002?gh_jid=8366850002",
+      "score": 63,
+      "source": "Greenhouse",
+      "posted": "2026-10-13",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8366850002"
+    },
+    {
       "title": "Senior Data Scientist, Experimentation",
       "company": "Robinhood",
       "location": "Menlo Park, CA",
@@ -575,18 +587,6 @@
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "5616144"
-    },
-    {
-      "title": "Data Engineer",
-      "company": "Brex",
-      "location": "San Francisco, California, United States",
-      "url": "https://www.brex.com/careers/8366850002?gh_jid=8366850002",
-      "score": 63,
-      "source": "Greenhouse",
-      "posted": "2026-10-13",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8366850002"
     },
     {
       "title": "Staff Software Engineer, Risk Data Engineering",
@@ -685,25 +685,13 @@
       "id": "8386380"
     },
     {
-      "title": "Data Engineer",
-      "company": "Cloudflare",
-      "location": "Hybrid",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8055118?gh_jid=8055118",
-      "score": 63,
-      "source": "Greenhouse",
-      "posted": "2026-11-13",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8055118"
-    },
-    {
       "title": "Senior Data Scientist",
       "company": "MongoDB",
       "location": "Cork, Ireland; Dublin, Ireland",
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8135458",
       "score": 63,
       "source": "Greenhouse",
-      "posted": "2026-11-23",
+      "posted": "2026-11-25",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8135458"
@@ -743,6 +731,18 @@
       "industry": "AI/ML",
       "salary": "See posting",
       "id": "8115028"
+    },
+    {
+      "title": "Data Engineer",
+      "company": "Cloudflare",
+      "location": "Hybrid",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8055118?gh_jid=8055118",
+      "score": 63,
+      "source": "Greenhouse",
+      "posted": "2026-11-13",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8055118"
     },
     {
       "title": "Data Engineer",
@@ -891,14 +891,14 @@
     {
       "title": "Data Analyst",
       "company": "Stripe",
-      "location": "Canada",
-      "url": "https://stripe.com/jobs/search?gh_jid=5416444",
+      "location": "US",
+      "url": "https://stripe.com/jobs/search?gh_jid=5601881",
       "score": 60,
       "source": "Greenhouse",
       "posted": "2026-11-19",
       "industry": "SaaS/Tech",
       "salary": "See posting",
-      "id": "5416444"
+      "id": "5601881"
     },
     {
       "title": "Data Analyst, SF",
@@ -911,18 +911,6 @@
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8189909"
-    },
-    {
-      "title": "Data Analyst",
-      "company": "Cloudflare",
-      "location": "Hybrid",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8109620?gh_jid=8109620",
-      "score": 60,
-      "source": "Greenhouse",
-      "posted": "2026-11-09",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8109620"
     },
     {
       "title": "Lead Product Data Scientist, Agents",
@@ -955,7 +943,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8072076",
       "score": 60,
       "source": "Greenhouse",
-      "posted": "2026-11-24",
+      "posted": "2026-11-25",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8072076"
@@ -967,22 +955,22 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/7445240",
       "score": 60,
       "source": "Greenhouse",
-      "posted": "2026-11-24",
+      "posted": "2026-11-25",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "7445240"
     },
     {
-      "title": "Staff Data Analyst",
-      "company": "GitLab",
-      "location": "Bangalore, India",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8827370002",
+      "title": "Data Analyst",
+      "company": "Cloudflare",
+      "location": "Hybrid",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8109620?gh_jid=8109620",
       "score": 60,
       "source": "Greenhouse",
-      "posted": "2026-11-17",
+      "posted": "2026-11-09",
       "industry": "SaaS/Tech",
       "salary": "See posting",
-      "id": "8827370002"
+      "id": "8109620"
     },
     {
       "title": "Tech Lead Manager, Claude Code Data Scientist",
@@ -1007,10 +995,22 @@
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "5116820008"
+    },
+    {
+      "title": "Staff Data Analyst",
+      "company": "GitLab",
+      "location": "Bangalore, India",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8827370002",
+      "score": 60,
+      "source": "Greenhouse",
+      "posted": "2026-11-17",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8827370002"
     }
   ],
   "total": 84,
-  "last_updated": "November 24, 2026 11:23 PM UTC",
+  "last_updated": "November 25, 2026 10:56 PM UTC",
   "companies_scanned": 260,
   "sources": {
     "greenhouse": 90,
