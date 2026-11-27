@@ -37,6 +37,18 @@
       "id": "8044650"
     },
     {
+      "title": "Senior Data Scientist, Enterprise Analytics",
+      "company": "GitLab",
+      "location": "Remote, Canada; Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8922013002",
+      "score": 77,
+      "source": "Greenhouse",
+      "posted": "2026-11-26",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8922013002"
+    },
+    {
       "title": "Senior Market Data Engineer",
       "company": "Coinbase",
       "location": "Remote - USA",
@@ -223,7 +235,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8282760",
       "score": 69,
       "source": "Greenhouse",
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8282760"
@@ -307,7 +319,7 @@
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8393933",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-11-26",
+      "posted": "2026-11-27",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8393933"
@@ -331,7 +343,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8104403",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8104403"
@@ -343,7 +355,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8126946",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "industry": "E-Commerce",
       "salary": "See posting",
       "id": "8126946"
@@ -367,7 +379,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/7974605",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "industry": "E-Commerce",
       "salary": "See posting",
       "id": "7974605"
@@ -433,18 +445,6 @@
       "id": "8186442"
     },
     {
-      "title": "Staff Data Scientist, Marketing Analytics",
-      "company": "Chime",
-      "location": "San Francisco, CA, USA",
-      "url": "https://boards.greenhouse.io/chime/jobs/8882465002?gh_jid=8882465002",
-      "score": 64,
-      "source": "Greenhouse",
-      "posted": "2026-11-05",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8882465002"
-    },
-    {
       "title": "Analytics Engineer Intern",
       "company": "Coinbase",
       "location": "Hybrid - New York, NY",
@@ -455,6 +455,18 @@
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8175471"
+    },
+    {
+      "title": "Staff Data Scientist, Marketing Analytics",
+      "company": "Chime",
+      "location": "San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8882465002?gh_jid=8882465002",
+      "score": 64,
+      "source": "Greenhouse",
+      "posted": "2026-11-05",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8882465002"
     },
     {
       "title": "Analytics Engineer",
@@ -748,13 +760,13 @@
       "title": "Data Engineer",
       "company": "Lyft",
       "location": "Toronto, Canada",
-      "url": "https://app.careerpuck.com/job-board/lyft/job/8662205002?gh_jid=8662205002",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8931413002?gh_jid=8931413002",
       "score": 63,
       "source": "Greenhouse",
       "posted": "2026-11-10",
       "industry": "SaaS/Tech",
       "salary": "See posting",
-      "id": "8662205002"
+      "id": "8931413002"
     },
     {
       "title": "Data Engineer Intern (Summer 2027)",
@@ -891,14 +903,14 @@
     {
       "title": "Data Analyst",
       "company": "Stripe",
-      "location": "Canada",
-      "url": "https://stripe.com/jobs/search?gh_jid=5416444",
+      "location": "US",
+      "url": "https://stripe.com/jobs/search?gh_jid=5601881",
       "score": 60,
       "source": "Greenhouse",
       "posted": "2026-11-19",
       "industry": "SaaS/Tech",
       "salary": "See posting",
-      "id": "5416444"
+      "id": "5601881"
     },
     {
       "title": "Data Analyst, SF",
@@ -939,38 +951,38 @@
     {
       "title": "Business Intelligence Manager II",
       "company": "Instacart",
-      "location": "United States - Remote",
-      "url": "https://instacart.careers/job/?gh_jid=8407367",
+      "location": "Canada - Remote (ON, AB, BC, or NS Only)",
+      "url": "https://instacart.careers/job/?gh_jid=8407369",
       "score": 60,
       "source": "Greenhouse",
       "posted": "2026-11-23",
       "industry": "SaaS/Tech",
       "salary": "See posting",
-      "id": "8407367"
+      "id": "8407369"
     },
     {
       "title": "Staff Data Scientist - Ads Measurement, Signals, Privacy",
       "company": "Reddit",
-      "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8072076",
+      "location": "Remote - British Columbia, Canada",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8103609",
       "score": 60,
       "source": "Greenhouse",
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "industry": "SaaS/Tech",
       "salary": "See posting",
-      "id": "8072076"
+      "id": "8103609"
     },
     {
       "title": "Staff Data Scientist, Marketing",
       "company": "Reddit",
-      "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/7445240",
+      "location": "Remote - Ontario, Canada",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/7931000",
       "score": 60,
       "source": "Greenhouse",
-      "posted": "2026-11-25",
+      "posted": "2026-11-26",
       "industry": "SaaS/Tech",
       "salary": "See posting",
-      "id": "7445240"
+      "id": "7931000"
     },
     {
       "title": "Staff Data Analyst",
@@ -1009,11 +1021,11 @@
       "id": "5116820008"
     }
   ],
-  "total": 84,
-  "last_updated": "November 26, 2026 10:48 PM UTC",
+  "total": 85,
+  "last_updated": "November 27, 2026 10:29 PM UTC",
   "companies_scanned": 260,
   "sources": {
-    "greenhouse": 90,
+    "greenhouse": 91,
     "lever": 2,
     "ashby": 0,
     "workday": 0
