@@ -235,10 +235,22 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8282760",
       "score": 69,
       "source": "Greenhouse",
-      "posted": "2026-11-26",
+      "posted": "2026-11-28",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8282760"
+    },
+    {
+      "title": "Data Scientist, Enterprise Analytics",
+      "company": "GitLab",
+      "location": "Remote, United Kingdom",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8963786002",
+      "score": 69,
+      "source": "Greenhouse",
+      "posted": "2026-11-27",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8963786002"
     },
     {
       "title": "Director, Analytics Engineering ",
@@ -343,7 +355,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8104403",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-11-26",
+      "posted": "2026-11-28",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8104403"
@@ -355,7 +367,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8126946",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-11-26",
+      "posted": "2026-11-28",
       "industry": "E-Commerce",
       "salary": "See posting",
       "id": "8126946"
@@ -379,7 +391,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/7974605",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-11-26",
+      "posted": "2026-11-28",
       "industry": "E-Commerce",
       "salary": "See posting",
       "id": "7974605"
@@ -445,18 +457,6 @@
       "id": "8186442"
     },
     {
-      "title": "Analytics Engineer Intern",
-      "company": "Coinbase",
-      "location": "Hybrid - New York, NY",
-      "url": "https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471",
-      "score": 64,
-      "source": "Greenhouse",
-      "posted": "2026-10-30",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8175471"
-    },
-    {
       "title": "Staff Data Scientist, Marketing Analytics",
       "company": "Chime",
       "location": "San Francisco, CA, USA",
@@ -467,6 +467,18 @@
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8882465002"
+    },
+    {
+      "title": "Analytics Engineer Intern",
+      "company": "Coinbase",
+      "location": "Hybrid - New York, NY",
+      "url": "https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471",
+      "score": 64,
+      "source": "Greenhouse",
+      "posted": "2026-10-30",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8175471"
     },
     {
       "title": "Analytics Engineer",
@@ -553,6 +565,30 @@
       "id": "8612045002"
     },
     {
+      "title": "Data Engineer",
+      "company": "Brex",
+      "location": "S\u00e3o Paulo, S\u00e3o Paulo, Brazil",
+      "url": "https://www.brex.com/careers/8523806002?gh_jid=8523806002",
+      "score": 63,
+      "source": "Greenhouse",
+      "posted": "2026-10-13",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8523806002"
+    },
+    {
+      "title": "Staff Software Engineer, Risk Data Engineering",
+      "company": "Stripe",
+      "location": "Toronto",
+      "url": "https://stripe.com/jobs/search?gh_jid=8112043",
+      "score": 63,
+      "source": "Greenhouse",
+      "posted": "2026-11-19",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8112043"
+    },
+    {
       "title": "Senior Data Scientist, Experimentation",
       "company": "Robinhood",
       "location": "Menlo Park, CA",
@@ -587,30 +623,6 @@
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "5616144"
-    },
-    {
-      "title": "Data Engineer",
-      "company": "Brex",
-      "location": "S\u00e3o Paulo, S\u00e3o Paulo, Brazil",
-      "url": "https://www.brex.com/careers/8523806002?gh_jid=8523806002",
-      "score": 63,
-      "source": "Greenhouse",
-      "posted": "2026-10-13",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8523806002"
-    },
-    {
-      "title": "Staff Software Engineer, Risk Data Engineering",
-      "company": "Stripe",
-      "location": "Toronto",
-      "url": "https://stripe.com/jobs/search?gh_jid=8112043",
-      "score": 63,
-      "source": "Greenhouse",
-      "posted": "2026-11-19",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8112043"
     },
     {
       "title": "Senior Data Scientist, AI Enablement",
@@ -697,18 +709,6 @@
       "id": "8386380"
     },
     {
-      "title": "Senior Data Scientist",
-      "company": "MongoDB",
-      "location": "Cork, Ireland; Dublin, Ireland",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8135458",
-      "score": 63,
-      "source": "Greenhouse",
-      "posted": "2026-11-25",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8135458"
-    },
-    {
       "title": "Data Engineer",
       "company": "Cloudflare",
       "location": "Hybrid",
@@ -719,6 +719,18 @@
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8055118"
+    },
+    {
+      "title": "Senior Data Scientist",
+      "company": "MongoDB",
+      "location": "Cork, Ireland; Dublin, Ireland",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8135458",
+      "score": 63,
+      "source": "Greenhouse",
+      "posted": "2026-11-25",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8135458"
     },
     {
       "title": "Data Engineer Intern (2027)",
@@ -967,7 +979,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8103609",
       "score": 60,
       "source": "Greenhouse",
-      "posted": "2026-11-26",
+      "posted": "2026-11-28",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8103609"
@@ -979,7 +991,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/7931000",
       "score": 60,
       "source": "Greenhouse",
-      "posted": "2026-11-26",
+      "posted": "2026-11-28",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "7931000"
@@ -1021,11 +1033,11 @@
       "id": "5116820008"
     }
   ],
-  "total": 85,
-  "last_updated": "November 27, 2026 10:29 PM UTC",
+  "total": 86,
+  "last_updated": "November 28, 2026 09:33 PM UTC",
   "companies_scanned": 260,
   "sources": {
-    "greenhouse": 91,
+    "greenhouse": 92,
     "lever": 2,
     "ashby": 0,
     "workday": 0
