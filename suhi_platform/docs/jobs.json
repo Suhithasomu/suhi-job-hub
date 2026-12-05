@@ -88,25 +88,13 @@
       "title": "Senior Data Analyst",
       "company": "MongoDB",
       "location": "Gurugram",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8224590",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8328780",
       "score": 73,
       "source": "Greenhouse",
       "posted": "2026-12-03",
       "industry": "SaaS/Tech",
       "salary": "See posting",
-      "id": "8224590"
-    },
-    {
-      "title": "Data Engineer - Corporate Data, Analytics & AI ",
-      "company": "Lyft",
-      "location": "Toronto, Canada",
-      "url": "https://app.careerpuck.com/job-board/lyft/job/8971624002?gh_jid=8971624002",
-      "score": 72,
-      "source": "Greenhouse",
-      "posted": "2026-12-04",
-      "industry": "AI/ML",
-      "salary": "See posting",
-      "id": "8971624002"
+      "id": "8328780"
     },
     {
       "title": "Recruiting Analytics Data Engineer ",
@@ -119,6 +107,18 @@
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "5424111008"
+    },
+    {
+      "title": "Data Engineer - Corporate Data, Analytics & AI ",
+      "company": "Lyft",
+      "location": "Toronto, Canada",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8971624002?gh_jid=8971624002",
+      "score": 72,
+      "source": "Greenhouse",
+      "posted": "2026-12-04",
+      "industry": "AI/ML",
+      "salary": "See posting",
+      "id": "8971624002"
     },
     {
       "title": "Sr. Manager, Analytics Engineering",
@@ -145,18 +145,6 @@
       "id": "8505462002"
     },
     {
-      "title": "Senior BI Analyst (12-Month Contract)",
-      "company": "Ripple",
-      "location": "London, UK",
-      "url": "https://ripple.com/careers/all-jobs/job/8439357?gh_jid=8439357",
-      "score": 71,
-      "source": "Greenhouse",
-      "posted": "2026-12-03",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8439357"
-    },
-    {
       "title": "Senior Data Engineer II",
       "company": "Oscar Health",
       "location": "New York, New York, United States",
@@ -167,6 +155,18 @@
       "industry": "Healthcare",
       "salary": "See posting",
       "id": "8386377"
+    },
+    {
+      "title": "Senior BI Analyst (12-Month Contract)",
+      "company": "Ripple",
+      "location": "London, UK",
+      "url": "https://ripple.com/careers/all-jobs/job/8439357?gh_jid=8439357",
+      "score": 71,
+      "source": "Greenhouse",
+      "posted": "2026-12-03",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8439357"
     },
     {
       "title": "Senior Data Engineer, Cloudforce One",
@@ -355,7 +355,7 @@
       "url": "https://jobs.elastic.co/jobs?gh_jid=8247144&gh_jid=8247144",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-10-06",
+      "posted": "2026-12-05",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8247144"
@@ -385,13 +385,13 @@
       "id": "8126946"
     },
     {
-      "title": "Senior Data Scientist, Safety Enforcement",
+      "title": "Senior Data Scientist, Safety",
       "company": "Reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8110339",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-11-23",
+      "posted": "2026-12-04",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8110339"
@@ -625,18 +625,6 @@
       "id": "8112043"
     },
     {
-      "title": "Senior Staff Data Scientist",
-      "company": "Ripple",
-      "location": "New York, NY, United States",
-      "url": "https://ripple.com/careers/all-jobs/job/8430397?gh_jid=8430397",
-      "score": 63,
-      "source": "Greenhouse",
-      "posted": "2026-12-04",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8430397"
-    },
-    {
       "title": "Senior Data Scientist, Lucie",
       "company": "Oscar Health",
       "location": "New York, New York, United States",
@@ -697,6 +685,18 @@
       "id": "8386380"
     },
     {
+      "title": "Senior Staff Data Scientist",
+      "company": "Ripple",
+      "location": "New York, NY, United States",
+      "url": "https://ripple.com/careers/all-jobs/job/8430397?gh_jid=8430397",
+      "score": 63,
+      "source": "Greenhouse",
+      "posted": "2026-12-04",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8430397"
+    },
+    {
       "title": "Senior Data Scientist",
       "company": "MongoDB",
       "location": "Cork, Ireland; Dublin, Ireland",
@@ -748,13 +748,13 @@
       "title": "Data Engineer",
       "company": "Lyft",
       "location": "Toronto, Canada",
-      "url": "https://app.careerpuck.com/job-board/lyft/job/8662205002?gh_jid=8662205002",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8931413002?gh_jid=8931413002",
       "score": 63,
       "source": "Greenhouse",
       "posted": "2026-11-10",
       "industry": "SaaS/Tech",
       "salary": "See posting",
-      "id": "8662205002"
+      "id": "8931413002"
     },
     {
       "title": "Data Engineer Intern (Summer 2027)",
@@ -939,18 +939,18 @@
     {
       "title": "Staff Data Scientist, Marketing",
       "company": "Reddit",
-      "location": "Remote - Ontario, Canada",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/7931000",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/7445240",
       "score": 60,
       "source": "Greenhouse",
       "posted": "2026-12-03",
       "industry": "SaaS/Tech",
       "salary": "See posting",
-      "id": "7931000"
+      "id": "7445240"
     }
   ],
   "total": 79,
-  "last_updated": "December 04, 2026 09:49 PM UTC",
+  "last_updated": "December 05, 2026 09:43 PM UTC",
   "companies_scanned": 260,
   "sources": {
     "greenhouse": 84,
