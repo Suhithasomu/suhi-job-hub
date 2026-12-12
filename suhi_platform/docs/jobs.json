@@ -49,6 +49,18 @@
       "id": "8922013002"
     },
     {
+      "title": "Sr. Analytics Engineer - R&D",
+      "company": "Fivetran",
+      "location": "PHL - Remote",
+      "url": "https://www.fivetran.com/careers/job?gh_jid=8221933003",
+      "score": 77,
+      "source": "Greenhouse",
+      "posted": "2026-12-11",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8221933003"
+    },
+    {
       "title": "Senior Market Data Engineer",
       "company": "Coinbase",
       "location": "Remote - USA",
@@ -97,18 +109,6 @@
       "id": "8328780"
     },
     {
-      "title": "Recruiting Analytics Data Engineer ",
-      "company": "Anthropic",
-      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424111008",
-      "score": 72,
-      "source": "Greenhouse",
-      "posted": "2026-12-10",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "5424111008"
-    },
-    {
       "title": "Data Engineer - Corporate Data, Analytics & AI ",
       "company": "Lyft",
       "location": "Toronto, Canada",
@@ -119,6 +119,18 @@
       "industry": "AI/ML",
       "salary": "See posting",
       "id": "8971624002"
+    },
+    {
+      "title": "Recruiting Analytics Data Engineer ",
+      "company": "Anthropic",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424111008",
+      "score": 72,
+      "source": "Greenhouse",
+      "posted": "2026-12-10",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "5424111008"
     },
     {
       "title": "Sr. Manager, Analytics Engineering",
@@ -253,6 +265,30 @@
       "id": "8431131"
     },
     {
+      "title": "Analytics Engineer",
+      "company": "Reddit",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8282760",
+      "score": 69,
+      "source": "Greenhouse",
+      "posted": "2026-12-11",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8282760"
+    },
+    {
+      "title": "Staff People Analytics Engineer",
+      "company": "Reddit",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8444915",
+      "score": 69,
+      "source": "Greenhouse",
+      "posted": "2026-12-11",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8444915"
+    },
+    {
       "title": "Data Scientist, Enterprise Analytics",
       "company": "GitLab",
       "location": "Remote, United Kingdom",
@@ -277,30 +313,6 @@
       "id": "8883003002"
     },
     {
-      "title": "Analytics Engineer",
-      "company": "Reddit",
-      "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8282760",
-      "score": 69,
-      "source": "Greenhouse",
-      "posted": "2026-12-10",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8282760"
-    },
-    {
-      "title": "Staff People Analytics Engineer",
-      "company": "Reddit",
-      "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8444915",
-      "score": 69,
-      "source": "Greenhouse",
-      "posted": "2026-12-10",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8444915"
-    },
-    {
       "title": "Staff Data Scientist, Marketplace Analytics ",
       "company": "ZocDoc",
       "location": "New York, NY; USA Remote",
@@ -311,6 +323,18 @@
       "industry": "E-Commerce",
       "salary": "See posting",
       "id": "7560841"
+    },
+    {
+      "title": "Recruiting Biz Ops - Business Analyst",
+      "company": "Stripe",
+      "location": "US-Remote, Chicago, Atlanta",
+      "url": "https://stripe.com/jobs/search?gh_jid=8404120",
+      "score": 68,
+      "source": "Greenhouse",
+      "posted": "2026-12-10",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8404120"
     },
     {
       "title": "Senior Data Scientist, Platform",
@@ -361,25 +385,13 @@
       "id": "8144836"
     },
     {
-      "title": "Recruiting Biz Ops - Business Analyst",
-      "company": "Stripe",
-      "location": "US-Remote, Chicago, Atlanta",
-      "url": "https://stripe.com/jobs/search?gh_jid=8404120",
-      "score": 68,
-      "source": "Greenhouse",
-      "posted": "2026-12-10",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8404120"
-    },
-    {
       "title": "Staff Data Engineer",
       "company": "Twilio",
       "location": "Remote - Ireland",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8393933",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-12-10",
+      "posted": "2026-12-11",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8393933"
@@ -403,7 +415,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8104403",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-12-10",
+      "posted": "2026-12-11",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8104403"
@@ -415,7 +427,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8126946",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-12-10",
+      "posted": "2026-12-11",
       "industry": "E-Commerce",
       "salary": "See posting",
       "id": "8126946"
@@ -439,7 +451,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/7974605",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-12-10",
+      "posted": "2026-12-11",
       "industry": "E-Commerce",
       "salary": "See posting",
       "id": "7974605"
@@ -487,7 +499,7 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8364868",
       "score": 65,
       "source": "Greenhouse",
-      "posted": "2026-11-19",
+      "posted": "2026-12-11",
       "industry": "FinTech",
       "salary": "See posting",
       "id": "8364868"
@@ -517,18 +529,6 @@
       "id": "8882465002"
     },
     {
-      "title": "Analytics Engineer Intern",
-      "company": "Coinbase",
-      "location": "Hybrid - New York, NY",
-      "url": "https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471",
-      "score": 64,
-      "source": "Greenhouse",
-      "posted": "2026-10-30",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8175471"
-    },
-    {
       "title": "Analytics Engineer",
       "company": "Stripe",
       "location": "New York or San Francisco",
@@ -539,6 +539,18 @@
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8430938"
+    },
+    {
+      "title": "Analytics Engineer Intern",
+      "company": "Coinbase",
+      "location": "Hybrid - New York, NY",
+      "url": "https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471",
+      "score": 64,
+      "source": "Greenhouse",
+      "posted": "2026-10-30",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8175471"
     },
     {
       "title": "Director, Analytics Engineering",
@@ -559,7 +571,7 @@
       "url": "https://www.workato.com/careers?gh_jid=8870119002#open-roles",
       "score": 64,
       "source": "Greenhouse",
-      "posted": "2026-11-06",
+      "posted": "2026-12-11",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8870119002"
@@ -567,14 +579,14 @@
     {
       "title": "Staff Analytics Engineer",
       "company": "ZocDoc",
-      "location": "New York, NY; Silicon Valley, CA",
-      "url": "https://job-boards.greenhouse.io/zocdoc/jobs/8356769",
+      "location": "Pune, Maharashtra, India",
+      "url": "https://job-boards.greenhouse.io/zocdoc/jobs/8447452",
       "score": 64,
       "source": "Greenhouse",
       "posted": "2026-12-07",
       "industry": "SaaS/Tech",
       "salary": "See posting",
-      "id": "8356769"
+      "id": "8447452"
     },
     {
       "title": "Director, Data Engineering",
@@ -613,18 +625,6 @@
       "id": "8612045002"
     },
     {
-      "title": "Staff Software Engineer, Risk Data Engineering",
-      "company": "Stripe",
-      "location": "Toronto",
-      "url": "https://stripe.com/jobs/search?gh_jid=8112043",
-      "score": 63,
-      "source": "Greenhouse",
-      "posted": "2026-11-19",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8112043"
-    },
-    {
       "title": "Senior Data Scientist, Experimentation",
       "company": "Robinhood",
       "location": "Menlo Park, CA",
@@ -659,6 +659,18 @@
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "5616144"
+    },
+    {
+      "title": "Staff Software Engineer, Risk Data Engineering",
+      "company": "Stripe",
+      "location": "Toronto",
+      "url": "https://stripe.com/jobs/search?gh_jid=8112043",
+      "score": 63,
+      "source": "Greenhouse",
+      "posted": "2026-11-19",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8112043"
     },
     {
       "title": "Senior Staff Data Scientist",
@@ -757,13 +769,25 @@
       "id": "8055118"
     },
     {
+      "title": "Revenue Data Scientist",
+      "company": "Gusto",
+      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8039553",
+      "score": 63,
+      "source": "Greenhouse",
+      "posted": "2026-12-11",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8039553"
+    },
+    {
       "title": "Intern, Data Engineering",
       "company": "Workato",
       "location": "Singapore",
       "url": "https://www.workato.com/careers?gh_jid=8731177002#open-roles",
       "score": 63,
       "source": "Greenhouse",
-      "posted": "2026-12-10",
+      "posted": "2026-12-11",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8731177002"
@@ -877,18 +901,6 @@
       "id": "9af127ee-0d56-4593-96f9-a06e78397e31"
     },
     {
-      "title": "Marketing Insights Analyst, Growth Marketing",
-      "company": "Coinbase",
-      "location": "Remote - USA",
-      "url": "https://www.coinbase.com/careers/positions/8434913?gh_jid=8434913",
-      "score": 60,
-      "source": "Greenhouse",
-      "posted": "2026-12-07",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8434913"
-    },
-    {
       "title": "Data Analyst",
       "company": "Stripe",
       "location": "Canada",
@@ -899,6 +911,18 @@
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "5416444"
+    },
+    {
+      "title": "Marketing Insights Analyst, Growth Marketing",
+      "company": "Coinbase",
+      "location": "Remote - USA",
+      "url": "https://www.coinbase.com/careers/positions/8434913?gh_jid=8434913",
+      "score": 60,
+      "source": "Greenhouse",
+      "posted": "2026-12-07",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8434913"
     },
     {
       "title": "Data Analyst",
@@ -943,17 +967,17 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8072076",
       "score": 60,
       "source": "Greenhouse",
-      "posted": "2026-12-10",
+      "posted": "2026-12-11",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8072076"
     }
   ],
-  "total": 79,
-  "last_updated": "December 11, 2026 06:57 AM UTC",
+  "total": 81,
+  "last_updated": "December 12, 2026 06:55 AM UTC",
   "companies_scanned": 260,
   "sources": {
-    "greenhouse": 84,
+    "greenhouse": 86,
     "lever": 2,
     "ashby": 0,
     "workday": 0
