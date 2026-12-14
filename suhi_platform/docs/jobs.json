@@ -100,13 +100,13 @@
       "title": "Senior Data Analyst",
       "company": "MongoDB",
       "location": "Gurugram",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8224590",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8328780",
       "score": 73,
       "source": "Greenhouse",
       "posted": "2026-12-08",
       "industry": "SaaS/Tech",
       "salary": "See posting",
-      "id": "8224590"
+      "id": "8328780"
     },
     {
       "title": "Data Engineer - Corporate Data, Analytics & AI ",
@@ -157,18 +157,6 @@
       "id": "8505462002"
     },
     {
-      "title": "Senior Data Engineer II",
-      "company": "Oscar Health",
-      "location": "New York, New York, United States",
-      "url": "https://oscarhealth.com/careers/jobs?gh_jid=8386377",
-      "score": 71,
-      "source": "Greenhouse",
-      "posted": "2026-12-03",
-      "industry": "Healthcare",
-      "salary": "See posting",
-      "id": "8386377"
-    },
-    {
       "title": "Senior BI Analyst (12-Month Contract)",
       "company": "Ripple",
       "location": "London, UK",
@@ -179,6 +167,18 @@
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8439357"
+    },
+    {
+      "title": "Senior Data Engineer II",
+      "company": "Oscar Health",
+      "location": "New York, New York, United States",
+      "url": "https://oscarhealth.com/careers/jobs?gh_jid=8386377",
+      "score": 71,
+      "source": "Greenhouse",
+      "posted": "2026-12-03",
+      "industry": "Healthcare",
+      "salary": "See posting",
+      "id": "8386377"
     },
     {
       "title": "Senior Data Engineer, Cloudforce One",
@@ -265,6 +265,30 @@
       "id": "8431131"
     },
     {
+      "title": "Analytics Engineer",
+      "company": "Reddit",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8282760",
+      "score": 69,
+      "source": "Greenhouse",
+      "posted": "2026-12-13",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8282760"
+    },
+    {
+      "title": "Staff People Analytics Engineer",
+      "company": "Reddit",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8444915",
+      "score": 69,
+      "source": "Greenhouse",
+      "posted": "2026-12-13",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8444915"
+    },
+    {
       "title": "Data Scientist, Enterprise Analytics",
       "company": "GitLab",
       "location": "Remote, United Kingdom",
@@ -287,30 +311,6 @@
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8883003002"
-    },
-    {
-      "title": "Analytics Engineer",
-      "company": "Reddit",
-      "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8282760",
-      "score": 69,
-      "source": "Greenhouse",
-      "posted": "2026-12-12",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8282760"
-    },
-    {
-      "title": "Staff People Analytics Engineer",
-      "company": "Reddit",
-      "location": "Remote - United States",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8444915",
-      "score": 69,
-      "source": "Greenhouse",
-      "posted": "2026-12-12",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8444915"
     },
     {
       "title": "Staff Data Scientist, Marketplace Analytics ",
@@ -415,7 +415,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8104403",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-12-12",
+      "posted": "2026-12-13",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8104403"
@@ -427,7 +427,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8126946",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-12-12",
+      "posted": "2026-12-13",
       "industry": "E-Commerce",
       "salary": "See posting",
       "id": "8126946"
@@ -451,7 +451,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/7974605",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-12-12",
+      "posted": "2026-12-13",
       "industry": "E-Commerce",
       "salary": "See posting",
       "id": "7974605"
@@ -467,18 +467,6 @@
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "5462966008"
-    },
-    {
-      "title": "Senior Data Scientist, Marketing",
-      "company": "ZocDoc",
-      "location": "New York, NY; Silicon Valley, CA; USA Remote",
-      "url": "https://job-boards.greenhouse.io/zocdoc/jobs/7958522",
-      "score": 68,
-      "source": "Greenhouse",
-      "posted": "2026-12-07",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "7958522"
     },
     {
       "title": "Data Analyst, Intern",
@@ -579,50 +567,14 @@
     {
       "title": "Staff Analytics Engineer",
       "company": "ZocDoc",
-      "location": "New York, NY; Silicon Valley, CA",
-      "url": "https://job-boards.greenhouse.io/zocdoc/jobs/8356769",
+      "location": "Pune, Maharashtra, India",
+      "url": "https://job-boards.greenhouse.io/zocdoc/jobs/8447452",
       "score": 64,
       "source": "Greenhouse",
       "posted": "2026-12-07",
       "industry": "SaaS/Tech",
       "salary": "See posting",
-      "id": "8356769"
-    },
-    {
-      "title": "Senior Data Scientist, Experimentation",
-      "company": "Robinhood",
-      "location": "Menlo Park, CA",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8356065?t=gh_src=&gh_jid=8356065",
-      "score": 63,
-      "source": "Greenhouse",
-      "posted": "2026-11-13",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8356065"
-    },
-    {
-      "title": "Senior Data Scientist, Product",
-      "company": "Robinhood",
-      "location": "Menlo Park, CA",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/8080893?t=gh_src=&gh_jid=8080893",
-      "score": 63,
-      "source": "Greenhouse",
-      "posted": "2026-11-11",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8080893"
-    },
-    {
-      "title": "Software Developer, Data Engineering",
-      "company": "Robinhood",
-      "location": "Toronto, Canada",
-      "url": "https://boards.greenhouse.io/robinhood/jobs/5616144?t=gh_src=&gh_jid=5616144",
-      "score": 63,
-      "source": "Greenhouse",
-      "posted": "2026-11-03",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "5616144"
+      "id": "8447452"
     },
     {
       "title": "Director, Data Engineering",
@@ -661,6 +613,42 @@
       "id": "8612045002"
     },
     {
+      "title": "Senior Data Scientist, Experimentation",
+      "company": "Robinhood",
+      "location": "Menlo Park, CA",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8356065?t=gh_src=&gh_jid=8356065",
+      "score": 63,
+      "source": "Greenhouse",
+      "posted": "2026-11-13",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8356065"
+    },
+    {
+      "title": "Senior Data Scientist, Product",
+      "company": "Robinhood",
+      "location": "Menlo Park, CA",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8080893?t=gh_src=&gh_jid=8080893",
+      "score": 63,
+      "source": "Greenhouse",
+      "posted": "2026-11-11",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8080893"
+    },
+    {
+      "title": "Software Developer, Data Engineering",
+      "company": "Robinhood",
+      "location": "Toronto, Canada",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/5616144?t=gh_src=&gh_jid=5616144",
+      "score": 63,
+      "source": "Greenhouse",
+      "posted": "2026-11-03",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "5616144"
+    },
+    {
       "title": "Staff Software Engineer, Risk Data Engineering",
       "company": "Stripe",
       "location": "Toronto",
@@ -671,6 +659,18 @@
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8112043"
+    },
+    {
+      "title": "Senior Staff Data Scientist",
+      "company": "Ripple",
+      "location": "New York, NY, United States",
+      "url": "https://ripple.com/careers/all-jobs/job/8430397?gh_jid=8430397",
+      "score": 63,
+      "source": "Greenhouse",
+      "posted": "2026-12-08",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8430397"
     },
     {
       "title": "Senior Data Scientist II, Fraud",
@@ -745,18 +745,6 @@
       "id": "8386380"
     },
     {
-      "title": "Senior Staff Data Scientist",
-      "company": "Ripple",
-      "location": "New York, NY, United States",
-      "url": "https://ripple.com/careers/all-jobs/job/8430397?gh_jid=8430397",
-      "score": 63,
-      "source": "Greenhouse",
-      "posted": "2026-12-08",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8430397"
-    },
-    {
       "title": "Data Engineer",
       "company": "Cloudflare",
       "location": "Hybrid",
@@ -796,13 +784,13 @@
       "title": "Data Engineer",
       "company": "Lyft",
       "location": "Toronto, Canada",
-      "url": "https://app.careerpuck.com/job-board/lyft/job/8662205002?gh_jid=8662205002",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8931413002?gh_jid=8931413002",
       "score": 63,
       "source": "Greenhouse",
       "posted": "2026-11-10",
       "industry": "SaaS/Tech",
       "salary": "See posting",
-      "id": "8662205002"
+      "id": "8931413002"
     },
     {
       "title": "Data Engineer Intern (Summer 2027)",
@@ -963,21 +951,21 @@
     {
       "title": "Staff Data Scientist - Ads Measurement, Signals, Privacy",
       "company": "Reddit",
-      "location": "Remote - British Columbia, Canada",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8103609",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8072076",
       "score": 60,
       "source": "Greenhouse",
-      "posted": "2026-12-12",
+      "posted": "2026-12-13",
       "industry": "SaaS/Tech",
       "salary": "See posting",
-      "id": "8103609"
+      "id": "8072076"
     }
   ],
-  "total": 81,
-  "last_updated": "December 13, 2026 05:29 AM UTC",
+  "total": 80,
+  "last_updated": "December 14, 2026 04:49 AM UTC",
   "companies_scanned": 260,
   "sources": {
-    "greenhouse": 86,
+    "greenhouse": 85,
     "lever": 2,
     "ashby": 0,
     "workday": 0
