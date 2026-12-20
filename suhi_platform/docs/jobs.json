@@ -223,7 +223,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8282760",
       "score": 69,
       "source": "Greenhouse",
-      "posted": "2026-12-13",
+      "posted": "2026-12-20",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8282760"
@@ -235,7 +235,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8444915",
       "score": 69,
       "source": "Greenhouse",
-      "posted": "2026-12-13",
+      "posted": "2026-12-20",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8444915"
@@ -313,18 +313,6 @@
       "id": "8404120"
     },
     {
-      "title": "Lead Data Engineer",
-      "company": "Elastic",
-      "location": "United States",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8247144&gh_jid=8247144",
-      "score": 68,
-      "source": "Greenhouse",
-      "posted": "2026-12-08",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8247144"
-    },
-    {
       "title": "Staff Data Engineer",
       "company": "Twilio",
       "location": "Remote - Ireland",
@@ -337,13 +325,25 @@
       "id": "8393933"
     },
     {
+      "title": "Lead Data Engineer",
+      "company": "Elastic",
+      "location": "United States",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8247144&gh_jid=8247144",
+      "score": 68,
+      "source": "Greenhouse",
+      "posted": "2026-12-08",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8247144"
+    },
+    {
       "title": "Senior Data Scientist, Ads",
       "company": "Reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8104403",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-12-13",
+      "posted": "2026-12-20",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8104403"
@@ -355,7 +355,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8126946",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-12-13",
+      "posted": "2026-12-20",
       "industry": "E-Commerce",
       "salary": "See posting",
       "id": "8126946"
@@ -379,7 +379,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/7974605",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-12-13",
+      "posted": "2026-12-20",
       "industry": "E-Commerce",
       "salary": "See posting",
       "id": "7974605"
@@ -399,14 +399,14 @@
     {
       "title": "Data Analyst, Intern",
       "company": "Stripe",
-      "location": "Toronto",
-      "url": "https://stripe.com/jobs/search?gh_jid=8194287",
+      "location": "New York, Seattle, South San Francisco HQ",
+      "url": "https://stripe.com/jobs/search?gh_jid=8194291",
       "score": 65,
       "source": "Greenhouse",
       "posted": "2026-12-15",
       "industry": "SaaS/Tech",
       "salary": "See posting",
-      "id": "8194287"
+      "id": "8194291"
     },
     {
       "title": "Finance and Strategy Data Analyst",
@@ -697,18 +697,6 @@
       "id": "8055118"
     },
     {
-      "title": "Revenue Data Scientist",
-      "company": "Gusto",
-      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
-      "url": "https://job-boards.greenhouse.io/gusto/jobs/8039553",
-      "score": 63,
-      "source": "Greenhouse",
-      "posted": "2026-12-15",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8039553"
-    },
-    {
       "title": "Intern, Data Engineering",
       "company": "Workato",
       "location": "Singapore",
@@ -719,6 +707,18 @@
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8731177002"
+    },
+    {
+      "title": "Revenue Data Scientist",
+      "company": "Gusto",
+      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8039553",
+      "score": 63,
+      "source": "Greenhouse",
+      "posted": "2026-12-15",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8039553"
     },
     {
       "title": "Data Engineer",
@@ -847,14 +847,14 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8072076",
       "score": 60,
       "source": "Greenhouse",
-      "posted": "2026-12-17",
+      "posted": "2026-12-20",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8072076"
     }
   ],
   "total": 71,
-  "last_updated": "December 19, 2026 06:07 PM UTC",
+  "last_updated": "December 20, 2026 06:09 PM UTC",
   "companies_scanned": 260,
   "sources": {
     "greenhouse": 76,
