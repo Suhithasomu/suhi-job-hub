@@ -27,14 +27,14 @@
     {
       "title": "Senior Software Engineer, Backend (Analytics Engineering EU)",
       "company": "Affirm",
-      "location": "Remote Spain",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8228475003",
+      "location": "Remote Poland",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8228477003",
       "score": 77,
       "source": "Greenhouse",
       "posted": "2026-12-16",
       "industry": "SaaS/Tech",
       "salary": "See posting",
-      "id": "8228475003"
+      "id": "8228477003"
     },
     {
       "title": "Senior Data Scientist, Enterprise Analytics",
@@ -145,18 +145,6 @@
       "id": "8439357"
     },
     {
-      "title": "Senior Data Engineer, Cloudforce One",
-      "company": "Cloudflare",
-      "location": "Hybrid",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8395358?gh_jid=8395358",
-      "score": 71,
-      "source": "Greenhouse",
-      "posted": "2026-12-04",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8395358"
-    },
-    {
       "title": "Senior Data Engineer, Marketing Intelligence",
       "company": "Elastic",
       "location": "Costa Rica",
@@ -167,6 +155,18 @@
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8447534"
+    },
+    {
+      "title": "Senior Data Engineer, Cloudforce One",
+      "company": "Cloudflare",
+      "location": "Hybrid",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8395358?gh_jid=8395358",
+      "score": 71,
+      "source": "Greenhouse",
+      "posted": "2026-12-04",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8395358"
     },
     {
       "title": "Senior Data Engineer",
@@ -181,25 +181,13 @@
       "id": "8040823003"
     },
     {
-      "title": "Data Analytics Engineer",
-      "company": "Coinbase",
-      "location": "Remote - USA",
-      "url": "https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396",
-      "score": 69,
-      "source": "Greenhouse",
-      "posted": "2026-12-08",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8447396"
-    },
-    {
       "title": "Analytics Engineer",
       "company": "Reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8282760",
       "score": 69,
       "source": "Greenhouse",
-      "posted": "2026-12-22",
+      "posted": "2026-12-23",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8282760"
@@ -211,7 +199,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8444915",
       "score": 69,
       "source": "Greenhouse",
-      "posted": "2026-12-22",
+      "posted": "2026-12-23",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8444915"
@@ -235,7 +223,7 @@
       "url": "https://job-boards.greenhouse.io/zocdoc/jobs/7560841",
       "score": 69,
       "source": "Greenhouse",
-      "posted": "2026-12-21",
+      "posted": "2026-12-23",
       "industry": "E-Commerce",
       "salary": "See posting",
       "id": "7560841"
@@ -259,7 +247,7 @@
       "url": "https://www.coinbase.com/careers/positions/8206668?gh_jid=8206668",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-12-07",
+      "posted": "2026-12-22",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8206668"
@@ -295,7 +283,7 @@
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8393933",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-12-18",
+      "posted": "2026-12-23",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8393933"
@@ -319,7 +307,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8104403",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-12-22",
+      "posted": "2026-12-23",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8104403"
@@ -331,7 +319,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8126946",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-12-22",
+      "posted": "2026-12-23",
       "industry": "E-Commerce",
       "salary": "See posting",
       "id": "8126946"
@@ -355,7 +343,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/7974605",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-12-22",
+      "posted": "2026-12-23",
       "industry": "E-Commerce",
       "salary": "See posting",
       "id": "7974605"
@@ -397,18 +385,6 @@
       "id": "8186442"
     },
     {
-      "title": "Staff Data Scientist, Marketing Analytics",
-      "company": "Chime",
-      "location": "San Francisco, CA, USA",
-      "url": "https://boards.greenhouse.io/chime/jobs/8882465002?gh_jid=8882465002",
-      "score": 64,
-      "source": "Greenhouse",
-      "posted": "2026-12-17",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8882465002"
-    },
-    {
       "title": "Analytics Engineer, Finance & Strategy",
       "company": "Robinhood",
       "location": "Menlo Park, CA",
@@ -419,6 +395,30 @@
       "industry": "FinTech",
       "salary": "See posting",
       "id": "8464636"
+    },
+    {
+      "title": "Analytics Engineer, Platforms Data Science",
+      "company": "Robinhood",
+      "location": "Menlo Park, CA",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8502582?t=gh_src=&gh_jid=8502582",
+      "score": 64,
+      "source": "Greenhouse",
+      "posted": "2026-12-22",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8502582"
+    },
+    {
+      "title": "Staff Data Scientist, Marketing Analytics",
+      "company": "Chime",
+      "location": "San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8882465002?gh_jid=8882465002",
+      "score": 64,
+      "source": "Greenhouse",
+      "posted": "2026-12-17",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8882465002"
     },
     {
       "title": "Analytics Engineer",
@@ -435,50 +435,14 @@
     {
       "title": "Staff Analytics Engineer",
       "company": "ZocDoc",
-      "location": "Pune, Maharashtra, India",
-      "url": "https://job-boards.greenhouse.io/zocdoc/jobs/8447452",
+      "location": "New York, NY; Silicon Valley, CA",
+      "url": "https://job-boards.greenhouse.io/zocdoc/jobs/8356769",
       "score": 64,
       "source": "Greenhouse",
-      "posted": "2026-12-21",
+      "posted": "2026-12-23",
       "industry": "SaaS/Tech",
       "salary": "See posting",
-      "id": "8447452"
-    },
-    {
-      "title": "Director, Data Engineering",
-      "company": "Chime",
-      "location": "San Francisco, CA, USA",
-      "url": "https://boards.greenhouse.io/chime/jobs/8765690002?gh_jid=8765690002",
-      "score": 63,
-      "source": "Greenhouse",
-      "posted": "2026-12-17",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8765690002"
-    },
-    {
-      "title": "Senior Data Scientist, Lending",
-      "company": "Chime",
-      "location": "San Francisco, CA, USA",
-      "url": "https://boards.greenhouse.io/chime/jobs/8612037002?gh_jid=8612037002",
-      "score": 63,
-      "source": "Greenhouse",
-      "posted": "2026-12-17",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8612037002"
-    },
-    {
-      "title": "Senior Data Scientist, Membership",
-      "company": "Chime",
-      "location": "San Francisco, CA, USA",
-      "url": "https://boards.greenhouse.io/chime/jobs/8612045002?gh_jid=8612045002",
-      "score": 63,
-      "source": "Greenhouse",
-      "posted": "2026-12-17",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8612045002"
+      "id": "8356769"
     },
     {
       "title": "Senior Credit Business Analyst",
@@ -539,6 +503,42 @@
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "5616144"
+    },
+    {
+      "title": "Director, Data Engineering",
+      "company": "Chime",
+      "location": "San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8765690002?gh_jid=8765690002",
+      "score": 63,
+      "source": "Greenhouse",
+      "posted": "2026-12-17",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8765690002"
+    },
+    {
+      "title": "Senior Data Scientist, Lending",
+      "company": "Chime",
+      "location": "San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8612037002?gh_jid=8612037002",
+      "score": 63,
+      "source": "Greenhouse",
+      "posted": "2026-12-17",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8612037002"
+    },
+    {
+      "title": "Senior Data Scientist, Membership",
+      "company": "Chime",
+      "location": "San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8612045002?gh_jid=8612045002",
+      "score": 63,
+      "source": "Greenhouse",
+      "posted": "2026-12-17",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8612045002"
     },
     {
       "title": "Staff Software Engineer, Risk Data Engineering",
@@ -667,7 +667,7 @@
       "url": "https://www.workato.com/careers?gh_jid=8731177002#open-roles",
       "score": 63,
       "source": "Greenhouse",
-      "posted": "2026-12-11",
+      "posted": "2026-12-23",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8731177002"
@@ -759,14 +759,14 @@
     {
       "title": "Data Analyst",
       "company": "Stripe",
-      "location": "Canada",
-      "url": "https://stripe.com/jobs/search?gh_jid=5416444",
+      "location": "US",
+      "url": "https://stripe.com/jobs/search?gh_jid=5601881",
       "score": 60,
       "source": "Greenhouse",
       "posted": "2026-12-21",
       "industry": "SaaS/Tech",
       "salary": "See posting",
-      "id": "5416444"
+      "id": "5601881"
     },
     {
       "title": "Data Analyst",
@@ -795,18 +795,18 @@
     {
       "title": "Staff Data Scientist - Ads Measurement, Signals, Privacy ",
       "company": "Reddit",
-      "location": "Remote - Ontario, Canada",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8103609",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8072076",
       "score": 60,
       "source": "Greenhouse",
-      "posted": "2026-12-22",
+      "posted": "2026-12-23",
       "industry": "SaaS/Tech",
       "salary": "See posting",
-      "id": "8103609"
+      "id": "8072076"
     }
   ],
   "total": 67,
-  "last_updated": "December 22, 2026 08:13 PM UTC",
+  "last_updated": "December 23, 2026 07:47 PM UTC",
   "companies_scanned": 260,
   "sources": {
     "greenhouse": 72,
