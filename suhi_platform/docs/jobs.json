@@ -27,26 +27,14 @@
     {
       "title": "Senior Software Engineer, Backend (Analytics Engineering EU)",
       "company": "Affirm",
-      "location": "Remote Poland",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8228477003",
+      "location": "Remote Spain",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8228475003",
       "score": 77,
       "source": "Greenhouse",
       "posted": "2026-12-16",
       "industry": "SaaS/Tech",
       "salary": "See posting",
-      "id": "8228477003"
-    },
-    {
-      "title": "Senior Data Scientist, Enterprise Analytics",
-      "company": "GitLab",
-      "location": "Remote, Canada; Remote, United States",
-      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8922013002",
-      "score": 77,
-      "source": "Greenhouse",
-      "posted": "2026-12-22",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8922013002"
+      "id": "8228475003"
     },
     {
       "title": "Senior Analytics Engineer, R&D",
@@ -55,7 +43,7 @@
       "url": "https://www.fivetran.com/careers/job?gh_jid=8221933003",
       "score": 77,
       "source": "Greenhouse",
-      "posted": "2026-12-22",
+      "posted": "2026-12-23",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8221933003"
@@ -229,6 +217,18 @@
       "id": "7560841"
     },
     {
+      "title": "Recruiting Biz Ops - Business Analyst",
+      "company": "Stripe",
+      "location": "US-Remote, Chicago, Atlanta",
+      "url": "https://stripe.com/jobs/search?gh_jid=8404120",
+      "score": 68,
+      "source": "Greenhouse",
+      "posted": "2026-12-15",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8404120"
+    },
+    {
       "title": "Senior Data Scientist, Platform",
       "company": "Coinbase",
       "location": "Remote - USA",
@@ -265,30 +265,6 @@
       "id": "8144836"
     },
     {
-      "title": "Recruiting Biz Ops - Business Analyst",
-      "company": "Stripe",
-      "location": "US-Remote, Chicago, Atlanta",
-      "url": "https://stripe.com/jobs/search?gh_jid=8404120",
-      "score": 68,
-      "source": "Greenhouse",
-      "posted": "2026-12-15",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8404120"
-    },
-    {
-      "title": "Staff Data Engineer",
-      "company": "Twilio",
-      "location": "Remote - Ireland",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8393933",
-      "score": 68,
-      "source": "Greenhouse",
-      "posted": "2026-12-23",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8393933"
-    },
-    {
       "title": "Lead Data Engineer",
       "company": "Elastic",
       "location": "United States",
@@ -299,6 +275,18 @@
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8247144"
+    },
+    {
+      "title": "Staff Data Engineer",
+      "company": "Twilio",
+      "location": "Remote - Ireland",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8393933",
+      "score": 68,
+      "source": "Greenhouse",
+      "posted": "2026-12-24",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8393933"
     },
     {
       "title": "Senior Data Scientist, Ads",
@@ -435,14 +423,14 @@
     {
       "title": "Staff Analytics Engineer",
       "company": "ZocDoc",
-      "location": "New York, NY; Silicon Valley, CA",
-      "url": "https://job-boards.greenhouse.io/zocdoc/jobs/8356769",
+      "location": "Pune, Maharashtra, India",
+      "url": "https://job-boards.greenhouse.io/zocdoc/jobs/8447452",
       "score": 64,
       "source": "Greenhouse",
       "posted": "2026-12-23",
       "industry": "SaaS/Tech",
       "salary": "See posting",
-      "id": "8356769"
+      "id": "8447452"
     },
     {
       "title": "Senior Credit Business Analyst",
@@ -676,13 +664,13 @@
       "title": "Data Engineer",
       "company": "Lyft",
       "location": "Toronto, Canada",
-      "url": "https://app.careerpuck.com/job-board/lyft/job/8931413002?gh_jid=8931413002",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8662205002?gh_jid=8662205002",
       "score": 63,
       "source": "Greenhouse",
       "posted": "2026-12-14",
       "industry": "SaaS/Tech",
       "salary": "See posting",
-      "id": "8931413002"
+      "id": "8662205002"
     },
     {
       "title": "Data Engineer, Safety & Customer Care",
@@ -739,7 +727,7 @@
       "url": "https://www.fivetran.com/careers/job?gh_jid=8017414003",
       "score": 63,
       "source": "Greenhouse",
-      "posted": "2026-12-22",
+      "posted": "2026-12-23",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8017414003"
@@ -805,11 +793,11 @@
       "id": "8072076"
     }
   ],
-  "total": 67,
-  "last_updated": "December 23, 2026 07:47 PM UTC",
+  "total": 66,
+  "last_updated": "December 24, 2026 07:46 PM UTC",
   "companies_scanned": 260,
   "sources": {
-    "greenhouse": 72,
+    "greenhouse": 70,
     "lever": 1,
     "ashby": 0,
     "workday": 0
