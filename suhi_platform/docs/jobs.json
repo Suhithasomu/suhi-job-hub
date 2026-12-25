@@ -1,18 +1,6 @@
 {
   "jobs": [
     {
-      "title": "Lead Analytics Engineer - Data Modeling & Quality",
-      "company": "Arcadia.io",
-      "location": "Remote (USA)",
-      "url": "https://jobs.lever.co/arcadia/16fb294b-eb50-4f1d-a3e9-fd0c34a8594e",
-      "score": 93,
-      "source": "Lever",
-      "posted": "2026-05-28",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "16fb294b-eb50-4f1d-a3e9-fd0c34a8594e"
-    },
-    {
       "title": "Senior Data Engineer- People Analytics ",
       "company": "SoFi",
       "location": "United States",
@@ -175,7 +163,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8282760",
       "score": 69,
       "source": "Greenhouse",
-      "posted": "2026-12-23",
+      "posted": "2026-12-24",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8282760"
@@ -187,7 +175,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8444915",
       "score": 69,
       "source": "Greenhouse",
-      "posted": "2026-12-23",
+      "posted": "2026-12-24",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8444915"
@@ -215,18 +203,6 @@
       "industry": "E-Commerce",
       "salary": "See posting",
       "id": "7560841"
-    },
-    {
-      "title": "Recruiting Biz Ops - Business Analyst",
-      "company": "Stripe",
-      "location": "US-Remote, Chicago, Atlanta",
-      "url": "https://stripe.com/jobs/search?gh_jid=8404120",
-      "score": 68,
-      "source": "Greenhouse",
-      "posted": "2026-12-15",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8404120"
     },
     {
       "title": "Senior Data Scientist, Platform",
@@ -265,6 +241,30 @@
       "id": "8144836"
     },
     {
+      "title": "Recruiting Biz Ops - Business Analyst",
+      "company": "Stripe",
+      "location": "US-Remote, Chicago, Atlanta",
+      "url": "https://stripe.com/jobs/search?gh_jid=8404120",
+      "score": 68,
+      "source": "Greenhouse",
+      "posted": "2026-12-15",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8404120"
+    },
+    {
+      "title": "Staff Data Engineer",
+      "company": "Twilio",
+      "location": "Remote - Ireland",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8393933",
+      "score": 68,
+      "source": "Greenhouse",
+      "posted": "2026-12-25",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8393933"
+    },
+    {
       "title": "Lead Data Engineer",
       "company": "Elastic",
       "location": "United States",
@@ -277,25 +277,13 @@
       "id": "8247144"
     },
     {
-      "title": "Staff Data Engineer",
-      "company": "Twilio",
-      "location": "Remote - Ireland",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8393933",
-      "score": 68,
-      "source": "Greenhouse",
-      "posted": "2026-12-24",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8393933"
-    },
-    {
       "title": "Senior Data Scientist, Ads",
       "company": "Reddit",
       "location": "Remote - United States",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8104403",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-12-23",
+      "posted": "2026-12-24",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8104403"
@@ -307,7 +295,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8126946",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-12-23",
+      "posted": "2026-12-24",
       "industry": "E-Commerce",
       "salary": "See posting",
       "id": "8126946"
@@ -331,7 +319,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/7974605",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-12-23",
+      "posted": "2026-12-24",
       "industry": "E-Commerce",
       "salary": "See posting",
       "id": "7974605"
@@ -373,6 +361,18 @@
       "id": "8186442"
     },
     {
+      "title": "Staff Data Scientist, Marketing Analytics",
+      "company": "Chime",
+      "location": "San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8882465002?gh_jid=8882465002",
+      "score": 64,
+      "source": "Greenhouse",
+      "posted": "2026-12-17",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8882465002"
+    },
+    {
       "title": "Analytics Engineer, Finance & Strategy",
       "company": "Robinhood",
       "location": "Menlo Park, CA",
@@ -397,18 +397,6 @@
       "id": "8502582"
     },
     {
-      "title": "Staff Data Scientist, Marketing Analytics",
-      "company": "Chime",
-      "location": "San Francisco, CA, USA",
-      "url": "https://boards.greenhouse.io/chime/jobs/8882465002?gh_jid=8882465002",
-      "score": 64,
-      "source": "Greenhouse",
-      "posted": "2026-12-17",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8882465002"
-    },
-    {
       "title": "Analytics Engineer",
       "company": "Workato",
       "location": "Singapore",
@@ -431,6 +419,42 @@
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8447452"
+    },
+    {
+      "title": "Director, Data Engineering",
+      "company": "Chime",
+      "location": "San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8765690002?gh_jid=8765690002",
+      "score": 63,
+      "source": "Greenhouse",
+      "posted": "2026-12-17",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8765690002"
+    },
+    {
+      "title": "Senior Data Scientist, Lending",
+      "company": "Chime",
+      "location": "San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8612037002?gh_jid=8612037002",
+      "score": 63,
+      "source": "Greenhouse",
+      "posted": "2026-12-17",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8612037002"
+    },
+    {
+      "title": "Senior Data Scientist, Membership",
+      "company": "Chime",
+      "location": "San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8612045002?gh_jid=8612045002",
+      "score": 63,
+      "source": "Greenhouse",
+      "posted": "2026-12-17",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8612045002"
     },
     {
       "title": "Senior Credit Business Analyst",
@@ -491,42 +515,6 @@
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "5616144"
-    },
-    {
-      "title": "Director, Data Engineering",
-      "company": "Chime",
-      "location": "San Francisco, CA, USA",
-      "url": "https://boards.greenhouse.io/chime/jobs/8765690002?gh_jid=8765690002",
-      "score": 63,
-      "source": "Greenhouse",
-      "posted": "2026-12-17",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8765690002"
-    },
-    {
-      "title": "Senior Data Scientist, Lending",
-      "company": "Chime",
-      "location": "San Francisco, CA, USA",
-      "url": "https://boards.greenhouse.io/chime/jobs/8612037002?gh_jid=8612037002",
-      "score": 63,
-      "source": "Greenhouse",
-      "posted": "2026-12-17",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8612037002"
-    },
-    {
-      "title": "Senior Data Scientist, Membership",
-      "company": "Chime",
-      "location": "San Francisco, CA, USA",
-      "url": "https://boards.greenhouse.io/chime/jobs/8612045002?gh_jid=8612045002",
-      "score": 63,
-      "source": "Greenhouse",
-      "posted": "2026-12-17",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8612045002"
     },
     {
       "title": "Staff Software Engineer, Risk Data Engineering",
@@ -637,18 +625,6 @@
       "id": "8055118"
     },
     {
-      "title": "Revenue Data Scientist",
-      "company": "Gusto",
-      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
-      "url": "https://job-boards.greenhouse.io/gusto/jobs/8039553",
-      "score": 63,
-      "source": "Greenhouse",
-      "posted": "2026-12-15",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8039553"
-    },
-    {
       "title": "Intern, Data Engineering",
       "company": "Workato",
       "location": "Singapore",
@@ -659,6 +635,18 @@
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8731177002"
+    },
+    {
+      "title": "Revenue Data Scientist",
+      "company": "Gusto",
+      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8039553",
+      "score": 63,
+      "source": "Greenhouse",
+      "posted": "2026-12-15",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8039553"
     },
     {
       "title": "Data Engineer",
@@ -787,18 +775,18 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8072076",
       "score": 60,
       "source": "Greenhouse",
-      "posted": "2026-12-23",
+      "posted": "2026-12-24",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8072076"
     }
   ],
-  "total": 66,
-  "last_updated": "December 24, 2026 07:46 PM UTC",
+  "total": 65,
+  "last_updated": "December 25, 2026 07:33 PM UTC",
   "companies_scanned": 260,
   "sources": {
     "greenhouse": 70,
-    "lever": 1,
+    "lever": 0,
     "ashby": 0,
     "workday": 0
   }
