@@ -1,6 +1,18 @@
 {
   "jobs": [
     {
+      "title": "Lead Analytics Engineer - Data Modeling & Quality",
+      "company": "Arcadia.io",
+      "location": "Remote (USA)",
+      "url": "https://jobs.lever.co/arcadia/16fb294b-eb50-4f1d-a3e9-fd0c34a8594e",
+      "score": 93,
+      "source": "Lever",
+      "posted": "2026-05-28",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "16fb294b-eb50-4f1d-a3e9-fd0c34a8594e"
+    },
+    {
       "title": "Senior Data Engineer- People Analytics ",
       "company": "SoFi",
       "location": "United States",
@@ -121,18 +133,6 @@
       "id": "8439357"
     },
     {
-      "title": "Senior Data Engineer, Marketing Intelligence",
-      "company": "Elastic",
-      "location": "Costa Rica",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8447534&gh_jid=8447534",
-      "score": 71,
-      "source": "Greenhouse",
-      "posted": "2026-12-16",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8447534"
-    },
-    {
       "title": "Senior Data Engineer, Cloudforce One",
       "company": "Cloudflare",
       "location": "Hybrid",
@@ -143,6 +143,18 @@
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8395358"
+    },
+    {
+      "title": "Senior Data Engineer, Marketing Intelligence",
+      "company": "Elastic",
+      "location": "Costa Rica",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8447534&gh_jid=8447534",
+      "score": 71,
+      "source": "Greenhouse",
+      "posted": "2026-12-16",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8447534"
     },
     {
       "title": "Senior Data Engineer",
@@ -625,18 +637,6 @@
       "id": "8055118"
     },
     {
-      "title": "Intern, Data Engineering",
-      "company": "Workato",
-      "location": "Singapore",
-      "url": "https://www.workato.com/careers?gh_jid=8731177002#open-roles",
-      "score": 63,
-      "source": "Greenhouse",
-      "posted": "2026-12-23",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8731177002"
-    },
-    {
       "title": "Revenue Data Scientist",
       "company": "Gusto",
       "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
@@ -647,6 +647,18 @@
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8039553"
+    },
+    {
+      "title": "Intern, Data Engineering",
+      "company": "Workato",
+      "location": "Singapore",
+      "url": "https://www.workato.com/careers?gh_jid=8731177002#open-roles",
+      "score": 63,
+      "source": "Greenhouse",
+      "posted": "2026-12-23",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8731177002"
     },
     {
       "title": "Data Engineer",
@@ -781,12 +793,12 @@
       "id": "8072076"
     }
   ],
-  "total": 65,
-  "last_updated": "December 25, 2026 07:33 PM UTC",
+  "total": 66,
+  "last_updated": "December 26, 2026 06:38 PM UTC",
   "companies_scanned": 260,
   "sources": {
     "greenhouse": 70,
-    "lever": 0,
+    "lever": 1,
     "ashby": 0,
     "workday": 0
   }
