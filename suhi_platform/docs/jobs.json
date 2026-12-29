@@ -103,7 +103,7 @@
       "url": "https://app.careerpuck.com/job-board/lyft/job/8971624002?gh_jid=8971624002",
       "score": 72,
       "source": "Greenhouse",
-      "posted": "2026-12-14",
+      "posted": "2026-12-29",
       "industry": "AI/ML",
       "salary": "See posting",
       "id": "8971624002"
@@ -175,7 +175,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8444915",
       "score": 69,
       "source": "Greenhouse",
-      "posted": "2026-12-28",
+      "posted": "2026-12-29",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8444915"
@@ -283,7 +283,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8126946",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-12-28",
+      "posted": "2026-12-29",
       "industry": "E-Commerce",
       "salary": "See posting",
       "id": "8126946"
@@ -307,7 +307,7 @@
       "url": "https://job-boards.greenhouse.io/reddit/jobs/7974605",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-12-28",
+      "posted": "2026-12-29",
       "industry": "E-Commerce",
       "salary": "See posting",
       "id": "7974605"
@@ -643,7 +643,7 @@
       "url": "https://app.careerpuck.com/job-board/lyft/job/8662205002?gh_jid=8662205002",
       "score": 63,
       "source": "Greenhouse",
-      "posted": "2026-12-14",
+      "posted": "2026-12-29",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8662205002"
@@ -655,7 +655,7 @@
       "url": "https://app.careerpuck.com/job-board/lyft/job/8979257002?gh_jid=8979257002",
       "score": 63,
       "source": "Greenhouse",
-      "posted": "2026-12-14",
+      "posted": "2026-12-29",
       "industry": "Healthcare",
       "salary": "See posting",
       "id": "8979257002"
@@ -667,7 +667,7 @@
       "url": "https://app.careerpuck.com/job-board/lyft/job/8856443002?gh_jid=8856443002",
       "score": 63,
       "source": "Greenhouse",
-      "posted": "2026-12-14",
+      "posted": "2026-12-29",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8856443002"
@@ -679,7 +679,7 @@
       "url": "https://app.careerpuck.com/job-board/lyft/job/8908005002?gh_jid=8908005002",
       "score": 63,
       "source": "Greenhouse",
-      "posted": "2026-12-14",
+      "posted": "2026-12-29",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8908005002"
@@ -691,7 +691,7 @@
       "url": "https://app.careerpuck.com/job-board/lyft/job/8938458002?gh_jid=8938458002",
       "score": 63,
       "source": "Greenhouse",
-      "posted": "2026-12-14",
+      "posted": "2026-12-29",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8938458002"
@@ -743,25 +743,13 @@
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8109620"
-    },
-    {
-      "title": "Lead Product Data Scientist, Agents",
-      "company": "Klaviyo",
-      "location": "Boston, MA",
-      "url": "https://www.klaviyo.com/careers/jobs/8048082003?gh_jid=8048082003",
-      "score": 60,
-      "source": "Greenhouse",
-      "posted": "2026-11-20",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8048082003"
     }
   ],
-  "total": 63,
-  "last_updated": "December 28, 2026 11:39 PM UTC",
+  "total": 62,
+  "last_updated": "December 29, 2026 09:03 PM UTC",
   "companies_scanned": 260,
   "sources": {
-    "greenhouse": 66,
+    "greenhouse": 65,
     "lever": 1,
     "ashby": 0,
     "workday": 0
