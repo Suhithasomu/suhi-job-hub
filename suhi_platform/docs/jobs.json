@@ -27,14 +27,14 @@
     {
       "title": "Senior Software Engineer, Backend (Analytics Engineering EU)",
       "company": "Affirm",
-      "location": "Remote Poland",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8228477003",
+      "location": "Remote Spain",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8228475003",
       "score": 77,
       "source": "Greenhouse",
       "posted": "2026-12-16",
       "industry": "SaaS/Tech",
       "salary": "See posting",
-      "id": "8228477003"
+      "id": "8228475003"
     },
     {
       "title": "Senior Analytics Engineer, R&D",
@@ -88,13 +88,13 @@
       "title": "Senior Data Analyst",
       "company": "MongoDB",
       "location": "Gurugram",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8328780",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8237571",
       "score": 73,
       "source": "Greenhouse",
       "posted": "2026-12-22",
       "industry": "SaaS/Tech",
       "salary": "See posting",
-      "id": "8328780"
+      "id": "8237571"
     },
     {
       "title": "Data Engineer - Corporate Data, Analytics & AI ",
@@ -103,7 +103,7 @@
       "url": "https://app.careerpuck.com/job-board/lyft/job/8971624002?gh_jid=8971624002",
       "score": 72,
       "source": "Greenhouse",
-      "posted": "2026-12-29",
+      "posted": "2026-12-30",
       "industry": "AI/ML",
       "salary": "See posting",
       "id": "8971624002"
@@ -133,18 +133,6 @@
       "id": "8439357"
     },
     {
-      "title": "Senior Data Engineer, Marketing Intelligence",
-      "company": "Elastic",
-      "location": "Costa Rica",
-      "url": "https://jobs.elastic.co/jobs?gh_jid=8447534&gh_jid=8447534",
-      "score": 71,
-      "source": "Greenhouse",
-      "posted": "2026-12-16",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8447534"
-    },
-    {
       "title": "Senior Data Engineer, Cloudforce One",
       "company": "Cloudflare",
       "location": "Hybrid",
@@ -155,6 +143,18 @@
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8395358"
+    },
+    {
+      "title": "Senior Data Engineer, Marketing Intelligence",
+      "company": "Elastic",
+      "location": "Costa Rica",
+      "url": "https://jobs.elastic.co/jobs?gh_jid=8447534&gh_jid=8447534",
+      "score": 71,
+      "source": "Greenhouse",
+      "posted": "2026-12-16",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8447534"
     },
     {
       "title": "Senior Data Engineer",
@@ -259,7 +259,7 @@
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8393933",
       "score": 68,
       "source": "Greenhouse",
-      "posted": "2026-12-28",
+      "posted": "2026-12-30",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8393933"
@@ -481,6 +481,18 @@
       "id": "8356065"
     },
     {
+      "title": "Senior Data Scientist, Finance & Strategy",
+      "company": "Robinhood",
+      "location": "Menlo Park, CA",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8506673?t=gh_src=&gh_jid=8506673",
+      "score": 63,
+      "source": "Greenhouse",
+      "posted": "2026-12-29",
+      "industry": "FinTech",
+      "salary": "See posting",
+      "id": "8506673"
+    },
+    {
       "title": "Senior Data Scientist, Product",
       "company": "Robinhood",
       "location": "Menlo Park, CA",
@@ -613,18 +625,6 @@
       "id": "8055118"
     },
     {
-      "title": "Revenue Data Scientist",
-      "company": "Gusto",
-      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
-      "url": "https://job-boards.greenhouse.io/gusto/jobs/8039553",
-      "score": 63,
-      "source": "Greenhouse",
-      "posted": "2026-12-15",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8039553"
-    },
-    {
       "title": "Intern, Data Engineering",
       "company": "Workato",
       "location": "Singapore",
@@ -637,13 +637,25 @@
       "id": "8731177002"
     },
     {
+      "title": "Revenue Data Scientist",
+      "company": "Gusto",
+      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8039553",
+      "score": 63,
+      "source": "Greenhouse",
+      "posted": "2026-12-15",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8039553"
+    },
+    {
       "title": "Data Engineer",
       "company": "Lyft",
       "location": "Toronto, Canada",
       "url": "https://app.careerpuck.com/job-board/lyft/job/8662205002?gh_jid=8662205002",
       "score": 63,
       "source": "Greenhouse",
-      "posted": "2026-12-29",
+      "posted": "2026-12-30",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8662205002"
@@ -655,7 +667,7 @@
       "url": "https://app.careerpuck.com/job-board/lyft/job/8979257002?gh_jid=8979257002",
       "score": 63,
       "source": "Greenhouse",
-      "posted": "2026-12-29",
+      "posted": "2026-12-30",
       "industry": "Healthcare",
       "salary": "See posting",
       "id": "8979257002"
@@ -667,7 +679,7 @@
       "url": "https://app.careerpuck.com/job-board/lyft/job/8856443002?gh_jid=8856443002",
       "score": 63,
       "source": "Greenhouse",
-      "posted": "2026-12-29",
+      "posted": "2026-12-30",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8856443002"
@@ -679,7 +691,7 @@
       "url": "https://app.careerpuck.com/job-board/lyft/job/8908005002?gh_jid=8908005002",
       "score": 63,
       "source": "Greenhouse",
-      "posted": "2026-12-29",
+      "posted": "2026-12-30",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8908005002"
@@ -691,7 +703,7 @@
       "url": "https://app.careerpuck.com/job-board/lyft/job/8938458002?gh_jid=8938458002",
       "score": 63,
       "source": "Greenhouse",
-      "posted": "2026-12-29",
+      "posted": "2026-12-30",
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8938458002"
@@ -745,11 +757,11 @@
       "id": "8109620"
     }
   ],
-  "total": 62,
-  "last_updated": "December 29, 2026 09:03 PM UTC",
+  "total": 63,
+  "last_updated": "December 30, 2026 11:44 PM UTC",
   "companies_scanned": 260,
   "sources": {
-    "greenhouse": 65,
+    "greenhouse": 66,
     "lever": 1,
     "ashby": 0,
     "workday": 0
