@@ -133,18 +133,6 @@
       "id": "8439357"
     },
     {
-      "title": "Senior Data Engineer, Cloudforce One",
-      "company": "Cloudflare",
-      "location": "Hybrid",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8395358?gh_jid=8395358",
-      "score": 71,
-      "source": "Greenhouse",
-      "posted": "2026-12-04",
-      "industry": "SaaS/Tech",
-      "salary": "See posting",
-      "id": "8395358"
-    },
-    {
       "title": "Senior Data Engineer, Marketing Intelligence",
       "company": "Elastic",
       "location": "Costa Rica",
@@ -155,6 +143,18 @@
       "industry": "SaaS/Tech",
       "salary": "See posting",
       "id": "8447534"
+    },
+    {
+      "title": "Senior Data Engineer, Cloudforce One",
+      "company": "Cloudflare",
+      "location": "Hybrid",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8395358?gh_jid=8395358",
+      "score": 71,
+      "source": "Greenhouse",
+      "posted": "2026-12-04",
+      "industry": "SaaS/Tech",
+      "salary": "See posting",
+      "id": "8395358"
     },
     {
       "title": "Senior Data Engineer",
@@ -735,14 +735,14 @@
     {
       "title": "Data Analyst",
       "company": "Stripe",
-      "location": "Canada",
-      "url": "https://stripe.com/jobs/search?gh_jid=5416444",
+      "location": "US",
+      "url": "https://stripe.com/jobs/search?gh_jid=5601881",
       "score": 60,
       "source": "Greenhouse",
       "posted": "2026-12-21",
       "industry": "SaaS/Tech",
       "salary": "See posting",
-      "id": "5416444"
+      "id": "5601881"
     },
     {
       "title": "Data Analyst",
@@ -758,7 +758,7 @@
     }
   ],
   "total": 63,
-  "last_updated": "January 01, 2027 09:09 PM UTC",
+  "last_updated": "January 02, 2027 07:13 PM UTC",
   "companies_scanned": 260,
   "sources": {
     "greenhouse": 66,
